@@ -16,11 +16,6 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
-    <string-array name="vpen_entries" translatable="false">
-        <item>@string/vpen_mode_letter</item>
-        <item>@string/vpen_mode_draw</item>
-    </string-array>
-
     <string-array name="vpen_values" translatable="false">
         <item>0</item>
         <item>1</item>

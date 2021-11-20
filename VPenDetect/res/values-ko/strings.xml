@@ -20,8 +20,4 @@
     <string name="vpen_label">V펜</string>
     <string name="vpen_switch">V펜</string>
     <string name="vpen_switch_summary">V펜을 뽑아 펜 터치모드로 변경합니다.</string>
-    <string name="vpen_mode">V펜 모드</string>
-    <string name="vpen_mode_dialog">V펜 모드 변경</string>
-    <string name="vpen_mode_letter">필기 모드</string>
-    <string name="vpen_mode_draw">그림 모드</string>
 </resources>

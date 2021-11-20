@@ -17,17 +17,12 @@ import android.preference.PreferenceManager;
 public class VPenDetect extends Service {
     private Context mContext;
     private static final String KEY_VPEN_ENABLE = "vpen_enable";
-    private static final String KEY_VPEN_MODE = "vpen_mode";
     private boolean mVPenEnabled = true;
-    private int mVPenMode;
 
     private static final String LOG_TAG = "V-PEN";
     private static final String PEN_CONNECT = "ON";
     private static final String PEN_DISCONNECT = "OFF";
     private final Object mLock = new Object();
-
-    private static final int LETTER_MODE = 0;
-    private static final int DRAW_MODE = 1;
 
     static native int setTouchMode(int state);
 
@@ -67,17 +62,13 @@ public class VPenDetect extends Service {
                 mVPenEnabled = sharedPrefs.getBoolean(
                         KEY_VPEN_ENABLE, true);
 
-                mVPenMode = Integer.parseInt(sharedPrefs.getString(KEY_VPEN_MODE,
-                        Integer.toString(LETTER_MODE)));
-
                 if (PEN_CONNECT.equals(switchState)) {
                     Log.d(LOG_TAG, "CONNECTED");
                     setTouchMode(0x0);
                 } else if (PEN_DISCONNECT.equals(switchState)) {
                     Log.d(LOG_TAG, "DISCONNECTED");
                     if (mVPenEnabled) {
-                        if (mVPenMode == LETTER_MODE) setTouchMode(0x2);
-                        else if (mVPenMode == DRAW_MODE) setTouchMode(0x3);
+                        setTouchMode(0x2);
                     }
                 }
 

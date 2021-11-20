@@ -20,8 +20,4 @@
     <string name="vpen_label" translatable="false">V-Pen</string>
     <string name="vpen_switch">V-Pen</string>
     <string name="vpen_switch_summary">Pull the V-Pen to change to pen mode.</string>
-    <string name="vpen_mode">V-Pen Mode</string>
-    <string name="vpen_mode_dialog">Change V-Pen Mode</string>
-    <string name="vpen_mode_letter">Letter Mode</string>
-    <string name="vpen_mode_draw">Draw Mode</string>
 </resources>
