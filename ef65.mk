@@ -14,6 +14,8 @@
 # limitations under the License.
 #
 
+TARGET_IS_16GB := true
+
 # Overlays
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
