@@ -1,0 +1,15 @@
+type ef65_btaddr, domain;
+type ef65_btaddr_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(ef65_btaddr)
+
+type ef65_btaddr_file, file_type;
+
+allow ef65_btaddr block_device:dir search;
+allow ef65_btaddr block_device:lnk_file read;
+allow ef65_btaddr persist_block_device:lnk_file read;
+allow ef65_btaddr persist_block_device:blk_file { getattr open read };
+
+allow ef65_btaddr ef65_btaddr_file:dir { add_name remove_name search write };
+allow ef65_btaddr ef65_btaddr_file:file { create getattr open rename unlink write };
+allow { hal_bluetooth_default qti_init_shell } ef65_btaddr_file:dir search;
+allow { hal_bluetooth_default qti_init_shell } ef65_btaddr_file:file { getattr open read };

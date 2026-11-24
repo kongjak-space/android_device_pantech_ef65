@@ -1,0 +1,2 @@
+/(vendor|system/vendor)/bin/ef65-btaddr    u:object_r:ef65_btaddr_exec:s0
+/dev/ef65-bluetooth(/.*)?                 u:object_r:ef65_btaddr_file:s0

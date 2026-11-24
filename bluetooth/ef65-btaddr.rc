@@ -1,0 +1,11 @@
+on post-fs-data
+    mkdir /dev/ef65-bluetooth 0755 root root
+    exec_start config_bdaddr
+
+service config_bdaddr /vendor/bin/ef65-btaddr
+    override
+    class late_start
+    user root
+    group root
+    disabled
+    oneshot

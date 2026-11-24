@@ -23,6 +23,10 @@ TARGET_OTA_ASSERT_DEVICE := ef65,ef65s
 
 # Bluetooth
 BOARD_BLUETOOTH_BDROID_BUILDCFG_INCLUDE_DIR := $(PLATFORM_PATH)/bluetooth
+QCOM_BT_USE_BTNV := false
+QCOM_BT_READ_ADDR_FROM_PROP := false
+BOARD_KERNEL_CMDLINE := $(filter-out androidboot.btmacaddr=00:00:00:00:00:00,$(BOARD_KERNEL_CMDLINE))
+BOARD_SEPOLICY_DIRS += $(PLATFORM_PATH)/bluetooth/sepolicy
 
 # Kernel
 TARGET_KERNEL_CONFIG := LineageOS_ef65_defconfig

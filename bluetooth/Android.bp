@@ -1,0 +1,9 @@
+// SPDX-License-Identifier: Apache-2.0
+cc_binary {
+    name: "ef65-btaddr",
+    vendor: true,
+    srcs: ["btaddr.cpp"],
+    shared_libs: ["libbase"],
+    init_rc: ["ef65-btaddr.rc"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}
