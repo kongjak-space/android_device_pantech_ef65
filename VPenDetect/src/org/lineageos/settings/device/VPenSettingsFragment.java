@@ -17,27 +17,14 @@
 
 package org.lineageos.settings.device;
 
-import android.app.ActionBar;
 import android.os.Bundle;
-import android.view.MenuItem;
 
-import androidx.preference.PreferenceFragment;
+import androidx.preference.PreferenceFragmentCompat;
 
-public class VPenSettingsFragment extends PreferenceFragment {
+public class VPenSettingsFragment extends PreferenceFragmentCompat {
 
     @Override
     public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
-        addPreferencesFromResource(R.xml.vpen_panel);
-        final ActionBar actionBar = getActivity().getActionBar();
-        actionBar.setDisplayHomeAsUpEnabled(true);
-    }
-
-    @Override
-    public boolean onOptionsItemSelected(MenuItem item) {
-        if (item.getItemId() == android.R.id.home) {
-            getActivity().onBackPressed();
-            return true;
-        }
-        return false;
+        setPreferencesFromResource(R.xml.vpen_panel, rootKey);
     }
 }

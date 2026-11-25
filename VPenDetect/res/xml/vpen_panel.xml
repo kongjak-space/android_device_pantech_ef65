@@ -15,12 +15,16 @@
      See the License for the specific language governing permissions and
      limitations under the License.
 -->
-<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" >
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
-        <SwitchPreference
-            android:key="vpen_enable"
-            android:title="@string/vpen_switch"
-            android:summary="@string/vpen_switch_summary"
-            android:defaultValue="true" />
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="vpen_enable"
+        android:title="@string/vpen_switch"
+        android:defaultValue="true" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="vpen_footer"
+        android:title="@string/vpen_switch_summary"
+        android:selectable="false" />
 
 </PreferenceScreen>

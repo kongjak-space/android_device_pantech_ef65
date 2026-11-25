@@ -18,14 +18,20 @@
 package org.lineageos.settings.device;
 
 import android.os.Bundle;
-import android.preference.PreferenceActivity;
 
-public class VPenSettingsActivity extends PreferenceActivity {
+import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
 
+public class VPenSettingsActivity extends CollapsingToolbarBaseActivity {
+
+    @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setTitle(R.string.vpen_label);
 
-        getFragmentManager().beginTransaction().replace(android.R.id.content,
-                new VPenSettingsFragment()).commit();
+        if (savedInstanceState == null) {
+            getSupportFragmentManager().beginTransaction()
+                    .replace(R.id.content_frame, new VPenSettingsFragment())
+                    .commit();
+        }
     }
 }
