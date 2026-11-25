@@ -28,6 +28,9 @@ QCOM_BT_READ_ADDR_FROM_PROP := false
 BOARD_KERNEL_CMDLINE := $(filter-out androidboot.btmacaddr=00:00:00:00:00:00,$(BOARD_KERNEL_CMDLINE))
 BOARD_SEPOLICY_DIRS += $(PLATFORM_PATH)/bluetooth/sepolicy
 
+# Graphics
+TARGET_DISABLE_POSTRENDER_CLEANUP := true
+
 # Kernel
 TARGET_KERNEL_CONFIG := LineageOS_ef65_defconfig
 
