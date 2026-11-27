@@ -1,6 +1,3 @@
-# OTA
-lineage.updater.uri=https://kongjak.com/updater/lineage/17.1/ef65.json
-
 # Bluetooth
 ro.bt.bdaddr_path=/dev/ef65-bluetooth/bdaddr
 
